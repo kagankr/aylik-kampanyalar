@@ -61,17 +61,25 @@ def dates(text):
     if "kampanya baslangic ve bitis" in s:
         s = s.split("kampanya baslangic ve bitis", 1)[1].split("bonus gecerlilik", 1)[0]
     months = "|".join(AYLAR)
-    # 1 Eylül 2026 - 30 Eylül 2026; 1 - 30 Eylül 2026;
-    # 15 Ağustos - 30 Eylül 2026. First explicit range wins.
-    pattern = rf"(\d{{1,2}})\s*({months})?\s*(20\d{{2}})?\s*-\s*(\d{{1,2}})\s*({months})\s*(20\d{{2}})"
-    m = re.search(pattern, s)
-    if m:
-        d1, m1, y1, d2, m2, y2 = m.groups()
-        return iso(y1 or y2, AYLAR[m1 or m2], d1), iso(y2, AYLAR[m2], d2)
-    m = re.search(r"(\d{1,2})[./](\d{1,2})[./](20\d{2})\s*-\s*(\d{1,2})[./](\d{1,2})[./](20\d{2})", s)
-    if m:
-        d1, m1, y1, d2, m2, y2 = m.groups()
-        return iso(y1, m1, d1), iso(y2, m2, d2)
+    # 1 Eylül 2026 - 30 Eylül 2026; 1 - 30 Eylül 2026; 15 Ağustos - 30 Eylül 2026;
+    # 2.12.2026 - 4.1.2027. (?<!\d) keeps "2026" from being read as day 26.
+    # The earliest explicit range in the text wins.
+    named = re.search(rf"(?<!\d)(\d{{1,2}})\s*({months})?\s*(20\d{{2}})?\s*-\s*(\d{{1,2}})\s*({months})\s*(20\d{{2}})", s)
+    numeric = re.search(r"(?<!\d)(\d{1,2})[./](\d{1,2})[./](20\d{2})\s*-\s*(\d{1,2})[./](\d{1,2})[./](20\d{2})", s)
+    found = []
+    if named:
+        d1, m1, y1, d2, m2, y2 = named.groups()
+        start, end = iso(y1 or y2, AYLAR[m1 or m2], d1), iso(y2, AYLAR[m2], d2)
+        if start and end and start > end and not y1:
+            # "26 Aralık - 4 Ocak 2027": the start belongs to the previous year.
+            start = iso(int(y2) - 1, AYLAR[m1 or m2], d1)
+        found.append((named.start(), start, end))
+    if numeric:
+        d1, m1, y1, d2, m2, y2 = numeric.groups()
+        found.append((numeric.start(), iso(y1, m1, d1), iso(y2, m2, d2)))
+    for _, start, end in sorted(found):
+        if start and end and start <= end:
+            return start, end
     return None, None
 
 
@@ -179,6 +187,79 @@ def initial_data():
     return {"surum": 1, "guncelleme": None, "kategoriler": KATEGORILER, "kartlar": [{"id": f"kart-{i+1}", "ad": f"Kart {i+1}", "sahip": "", "program": programs[i], "banka": "", "renk": colors[i], "aktif": False} for i in range(4)], "kampanyalar": [], "kaynaklar": {}}
 
 
+PUAN_TIPLERI = {"nakit", "serbest", "markaKilitli"}
+
+
+def _iso_date(value):
+    try:
+        return isinstance(value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", value) and date.fromisoformat(value).isoformat() == value
+    except ValueError:
+        return False
+
+
+def campaign_problem(c):
+    """Same rules as validCampaign in index.html; None means the app accepts it."""
+    if not isinstance(c, dict) or not isinstance(c.get("id"), str) or not isinstance(c.get("baslik"), str):
+        return "id/başlık"
+    if c.get("program") not in SITELER:
+        return "program"
+    if not isinstance(c.get("kategori"), list) or not all(k in KATEGORILER for k in c["kategori"]):
+        return "kategori"
+    if c.get("puanTipi") not in PUAN_TIPLERI:
+        return "puanTipi"
+    for k in ("minHarcama", "ustLimit", "sabitKazanc", "oran", "taksitAy"):
+        v = c.get(k)
+        if v is not None and (isinstance(v, bool) or not isinstance(v, (int, float)) or v != v or v in (float("inf"),) or v < 0):
+            return k
+    if (c.get("oran") or 0) > 1 or (c.get("taksitAy") or 0) > 36:
+        return "oran/taksit"
+    if c.get("taksitAy") is not None and not float(c["taksitAy"]).is_integer():
+        return "taksitAy"
+    for k in ("baslangic", "bitis"):
+        if c.get(k) and not _iso_date(c[k]):
+            return k
+    if c.get("baslangic") and c.get("bitis") and c["baslangic"] > c["bitis"]:
+        return "tarih sırası"
+    tiers = c.get("kademeler")
+    if tiers:
+        ok = isinstance(tiers, list) and all(isinstance(t, dict) and isinstance(t.get("minHarcama"), (int, float)) and t["minHarcama"] >= 0 and isinstance(t.get("sabitKazanc"), (int, float)) and t["sabitKazanc"] >= 0 and (t.get("maxHarcama") is None or isinstance(t["maxHarcama"], (int, float)) and t["maxHarcama"] >= t["minHarcama"]) for t in tiers)
+        if not ok:
+            return "kademeler"
+    return None
+
+
+def repair_campaign(c):
+    """Unreadable or reversed dates become unknown: the campaign stays listed but is never ranked."""
+    bad = any(c.get(k) and not _iso_date(c[k]) for k in ("baslangic", "bitis")) or (c.get("baslangic") and c.get("bitis") and c["baslangic"] > c["bitis"])
+    if not bad:
+        return c
+    print(f"Uyarı: tarih okunamadı, tarihler boşaltıldı: {c.get('url')} ({c.get('baslangic')} / {c.get('bitis')})", flush=True)
+    return {**c, "baslangic": None, "bitis": None, "hesaplanabilir": False}
+
+
+def check_file(path):
+    """Repair date faults in place, then fail before publishing if the app would still reject the JSON."""
+    path = Path(path)
+    data = json.loads(path.read_text(encoding="utf-8"))
+    campaigns = data.get("kampanyalar")
+    if not isinstance(campaigns, list) or not campaigns:
+        print("::error::kampanyalar listesi yok veya boş", flush=True)
+        return 1
+    repaired = [repair_campaign(c) if isinstance(c, dict) else c for c in campaigns]
+    if repaired != campaigns:
+        data["kampanyalar"] = campaigns = repaired
+        atomic_write(path, data)
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+                f.write("repaired=true\n")
+    problems = [(c.get("url") if isinstance(c, dict) else c, campaign_problem(c)) for c in campaigns]
+    problems = [x for x in problems if x[1]]
+    for url, problem in problems:
+        print(f"::error::Uygulamanın reddedeceği kampanya ({problem}): {url}", flush=True)
+    print(f"Doğrulama: {len(campaigns)} kampanya, {len(problems)} sorunlu", flush=True)
+    return 1 if problems else 0
+
+
 def merge_results(old, fresh, errors, now):
     """Per-source preservation; the 30-total gate protects first and later runs."""
     result = dict(old)
@@ -200,6 +281,7 @@ def merge_results(old, fresh, errors, now):
                 if prior.get("baslangic") == item.get("baslangic") and prior.get("bitis") == item.get("bitis") and item.get("bitis"):
                     if "katilim" in prior:
                         item["katilim"] = prior["katilim"]
+            incoming = [repair_campaign(c) for c in incoming]
             campaigns.extend(incoming)
             health[program] = {"durum": "ok", "sonDeneme": now, "sonBasari": now, "adet": len(incoming)}
             successes += 1
@@ -376,7 +458,10 @@ if __name__ == "__main__":
     parser.add_argument("--http", action="store_true")
     parser.add_argument("--details", type=int, default=80)
     parser.add_argument("--output", default=str(ROOT / "data/kampanyalar.json"))
+    parser.add_argument("--check", action="store_true", help="yalnız JSON dosyasını doğrula")
     arguments = parser.parse_args()
+    if arguments.check:
+        raise SystemExit(check_file(arguments.output))
     if arguments.details < 1:
         parser.error("--details en az 1 olmalı")
     raise SystemExit(asyncio.run(run(arguments)))
