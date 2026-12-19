@@ -19,6 +19,19 @@ class ScraperTests(unittest.TestCase):
         self.assertIsNone(h['minHarcama'])
         self.assertNotIn('sabitKazanc', h)
 
+    def test_year_digits_are_not_read_as_day(self):
+        text = 'KAMPANYA TARİHLERİ:2.12.2026 - 4.1.2027 ... 2-Aralık 2026- 4 Ocak 2027 tarihleri arasında'
+        self.assertEqual(s.dates(text), ('2026-12-02', '2027-01-04'))
+        self.assertEqual(s.dates('2 Aralık 2026-4 Ocak 2027'), ('2026-12-02', '2027-01-04'))
+        self.assertEqual(s.dates('26 Aralık - 4 Ocak 2027'), ('2026-12-26', '2027-01-04'))
+
+    def test_reversed_dates_are_cleared_not_published(self):
+        c = {'id': 'x', 'baslik': 'x', 'program': 'maximum', 'kategori': ['yemek'], 'puanTipi': 'serbest', 'taksitAy': 0, 'baslangic': '2027-01-26', 'bitis': '2027-01-04', 'hesaplanabilir': True}
+        fixed = s.repair_campaign(c)
+        self.assertIsNone(fixed['baslangic']); self.assertIsNone(fixed['bitis']); self.assertFalse(fixed['hesaplanabilir'])
+        self.assertIsNone(s.campaign_problem(fixed))
+        self.assertEqual(s.campaign_problem({**c, 'program': 'yok'}), 'program')
+
     def test_date_range_variants(self):
         for text in ['1–30 Eylül 2026', '1 Eylül 2026 - 30 Eylül 2026', '01.09.2026 - 30.09.2026']:
             self.assertEqual(s.dates(text), ('2026-09-01', '2026-09-30'))
