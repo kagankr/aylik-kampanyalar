@@ -1,6 +1,6 @@
 {
   "surum": 1,
-  "guncelleme": "2027-01-01T08:59:50+00:00",
+  "guncelleme": "2027-01-02T06:48:29+00:00",
   "kategoriler": {
     "market": "Market",
     "akaryakit": "Akaryakıt",
@@ -5623,20 +5623,20 @@
       "ustLimit": null,
       "oranIpucu": null,
       "taksitIpucu": null,
-      "metinOzeti": "Sektör: Elektronik Kampanya Koşulları: Bankkart'ınızın kredi kartı özelliği ile samsung.com/tr'de tek seferde yapacağınız alışverişlerinizde peşin fiyatına 6'ya varan taksit fırsatından yararlanabilirsiniz. İşleminiz esnasında satış yetkilisine taksit talebinizi hatırlatmanızda fayda bulunmaktadır. Bireysel ve ticari kartlar için uygulanan azami taksit sayısı yasal düzenlemelere göre farklılık gösterebilmektedir. Taksit özelliği olan Bankkart ve Bankkart Başak kart sahibi müşterilerimiz taksit fırsatından faydalanabilecektir. Satın alınan ürüne bağlı olarak taksit sayıları değişkenlik gösterebilmektedir. Birden fazla üründen oluşan siparişlerin taksitlendirilebilmesi için siparişlere konu ürünlerin tamamının taksitlendirmeye elverişli olması gerekmektedir. T.C. Ziraat Bankası A.Ş. ve Samsung Electronics Türkiye koşulları değiştirme ve kampanyayı durdurma hakkına sahiptir.",
-      "kosulHash": "e84943250d0a5458021c0412348f53ea7b5cc83033c0e3ddacaf2c85d467311f"
+      "metinOzeti": "Sektör: Elektronik Kampanya Koşulları: Bankkart'ınızın kredi kartı özelliği ile samsung.com/tr'de tek seferde yapacağınız alışverişlerinizde peşin fiyatına 6'ya varan taksit fırsatından yararlanabilirsiniz. Bireysel ve ticari kartlar için uygulanan azami taksit sayısı yasal düzenlemelere göre farklılık gösterebilmektedir. Taksit özelliği olan Bankkart ve Bankkart Başak kart sahibi müşterilerimiz taksit fırsatından faydalanabilecektir. Satın alınan ürüne bağlı olarak taksit sayıları değişkenlik gösterebilmektedir. Birden fazla üründen oluşan siparişlerin taksitlendirilebilmesi için siparişlere konu ürünlerin tamamının taksitlendirmeye elverişli olması gerekmektedir. T.C. Ziraat Bankası A.Ş. ve Samsung Electronics Türkiye koşulları değiştirme ve kampanyayı durdurma hakkına sahiptir.",
+      "kosulHash": "ab2263cb4dc1dab56a2a9bbaa093811d155e943b7af9af841c1692f0eaa33688"
     },
     {
-      "id": "bankkart-fd113b360c3a6025",
+      "id": "bankkart-f40bd8a2046fafef",
       "program": "bankkart",
-      "baslik": "Troy Apple mağazaları ve troyestore.com'da peşin fiyatına 5 taksit",
+      "baslik": "Troy Apple mağazaları ve troyestore.com'da peşin fiyatına 3 taksit",
       "kategori": [
         "elektronik"
       ],
       "marka": null,
       "baslangic": null,
       "bitis": "2027-01-31",
-      "url": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/troy-apple-magazalari-ve-troyestorecomda-pesin-fiyatina-5-taksit",
+      "url": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/troy-apple-magazalari-ve-troyestorecomda-pesin-fiyatina-3-taksit",
       "oran": null,
       "sabitKazanc": null,
       "taksitAy": 0,
@@ -5648,9 +5648,9 @@
       "minHarcama": null,
       "ustLimit": null,
       "oranIpucu": null,
-      "taksitIpucu": 5,
-      "metinOzeti": "Sektör: Elektronik Kampanya Koşulları: Bankkart kredi kartınız ile Troy Apple mağazaları ve www.troyestore.com adresinden yapacağınız alışverişlerinizde peşin fiyatına 5 taksit avantajından yararlanabilirsiniz. İşleminiz esnasında satış yetkilisine taksit talebinizi hatırlatmanızda fayda bulunmaktadır. Taksit seçenekleri sadece Bankkart'ın kredi kartı özelliği ile Bankkart yetkili üye işyerlerinde geçerlidir. Taksit özelliği olan Bankkart ve Bankkart Başak kart sahibi müşterilerimiz taksit fırsatından faydalanabilecektir. İşlem anındaki üye işyeri uygulamalarına ve satın alınan ürüne bağlı olarak taksit sayıları değişkenlik gösterebilmektedir. Bireysel ve ticari kartlar için uygulanan azami taksit sayısı yasal düzenlemelere göre farklılık gösterebilmektedir. T.C. Ziraat Bankası A.Ş. koşulları değiştirme ve kampanyayı durdurma hakkına sahiptir.",
-      "kosulHash": "01a86f0c6f0ed8c07ad42ec9d833374176a0b03dfc83ba23317006b617407c10"
+      "taksitIpucu": 3,
+      "metinOzeti": "Sektör: Elektronik Kampanya Koşulları: Bankkart kredi kartınız ile Troy Apple mağazaları ve www.troyestore.com adresinden yapacağınız alışverişlerinizde peşin fiyatına 3 taksit avantajından yararlanabilirsiniz. İşleminiz esnasında satış yetkilisine taksit talebinizi hatırlatmanızda fayda bulunmaktadır. Taksit seçenekleri sadece Bankkart'ın kredi kartı özelliği ile Bankkart yetkili üye işyerlerinde geçerlidir. Taksit özelliği olan Bankkart ve Bankkart Başak kart sahibi müşterilerimiz taksit fırsatından faydalanabilecektir. İşlem anındaki üye işyeri uygulamalarına ve satın alınan ürüne bağlı olarak taksit sayıları değişkenlik gösterebilmektedir. Bireysel ve ticari kartlar için uygulanan azami taksit sayısı yasal düzenlemelere göre farklılık gösterebilmektedir. T.C. Ziraat Bankası A.Ş. koşulları değiştirme ve kampanyayı durdurma hakkına sahiptir.",
+      "kosulHash": "34052db3d8027bb5cc3fa363d25f25b08c25f1885774ef9ace777be17a1a0ef2"
     },
     {
       "id": "bankkart-2c991cf2b1bc7e88",
@@ -5753,8 +5753,8 @@
       "ustLimit": null,
       "oranIpucu": null,
       "taksitIpucu": 6,
-      "metinOzeti": "Kart Numarası ile Katıl TCKN ile Katıl CEP TELEFONU NUMARANIZ 501 504 505 506 507 530 531 532 533 534 535 536 537 538 539 541 542 543 544 545 546 548 549 550 551 552 553 554 555 556 561 501 KARTINIZIN SON 6 HANESİ GÜVENLİK KODU GÖNDER CEP TELEFONU NUMARANIZ 501 504 505 506 507 530 531 532 533 534 535 536 537 538 539 541 542 543 544 545 546 548 549 550 551 552 553 554 555 556 561 501 TCKN GÜVENLİK KODU GÖNDER Size gelen kodu hatalı girdiniz. Lütfen bilgileri kontrol ederek tekrar deneyiniz. Size gelen kodu hatalı girdiniz. Lütfen bilgileri kontrol ederek tekrar deneyiniz. Sektör: Elektronik Kampanya Koşulları: Bireysel Bankkart kredi kartınız ile 1 Ocak-31 Ocak 2027 tarihleri arasında Monster Notebook mağazalarında veya monsternotebook.com.tr' de tek seferde yapacağınız; 50.000 TL- 99.999 TL arasındaki alışverişiniz ile 5.000 TL Jest Lira , 100.000 TL ve üzeri alışverişiniz ile 10.000 TL Jest Lira kazanabilirsiniz. Üstelik 60.000 TL?ye kadar alışverişlerinizde 3 taksit , 60.000 TL ve üzeri alışverişinizde 6 taksit fırsatından yararlanabilirsiniz. Kampanya ile 1 Ocak-31 Ocak 2027 tarihleri arasında geçerlidir. Kampanyaya Bankkart Mobil 'den, bankkart.com.tr 'den veya MONSTER yazıp 4757 'ye SMS göndererek katılabilirsiniz. Kampanyadan yararlanabilmek için alışveriş yapmadan önce kampanyaya katılmanız gerekmektedir. Kampanyadan yararlanabilmek için asıl kart sahibi tarafından kampa",
-      "kosulHash": "bbce3368ac4e0d5b7b600ce60129920d5f13a7a9e3cddcc1d03aca860472c0b2"
+      "metinOzeti": "Kart Numarası ile Katıl TCKN ile Katıl CEP TELEFONU NUMARANIZ 501 504 505 506 507 530 531 532 533 534 535 536 537 538 539 541 542 543 544 545 546 548 549 550 551 552 553 554 555 556 561 501 KARTINIZIN SON 6 HANESİ GÜVENLİK KODU GÖNDER CEP TELEFONU NUMARANIZ 501 504 505 506 507 530 531 532 533 534 535 536 537 538 539 541 542 543 544 545 546 548 549 550 551 552 553 554 555 556 561 501 TCKN GÜVENLİK KODU GÖNDER Size gelen kodu hatalı girdiniz. Lütfen bilgileri kontrol ederek tekrar deneyiniz. Size gelen kodu hatalı girdiniz. Lütfen bilgileri kontrol ederek tekrar deneyiniz. Sektör: Elektronik Kampanya Koşulları: Bireysel Bankkart kredi kartınız ile 1 Ocak-31 Ocak 2027 tarihleri arasında Monster Notebook mağazalarında veya monsternotebook.com.tr' de tek seferde yapacağınız; 50.000 TL- 99.999 TL arasındaki alışverişiniz ile 5.000 TL Jest Lira , 100.000 TL ve üzeri alışverişiniz ile 10.000 TL Jest Lira kazanabilirsiniz. Üstelik 60.000 TL'ye kadar alışverişlerinizde 3 taksit , 60.000 TL ve üzeri alışverişinizde 6 taksit fırsatından yararlanabilirsiniz. Kampanya ile 1 Ocak-31 Ocak 2027 tarihleri arasında geçerlidir. Kampanyaya Bankkart Mobil 'den, bankkart.com.tr 'den veya MONSTER yazıp 4757 'ye SMS göndererek katılabilirsiniz. Kampanyadan yararlanabilmek için alışveriş yapmadan önce kampanyaya katılmanız gerekmektedir. Kampanyadan yararlanabilmek için asıl kart sahibi tarafından kampa",
+      "kosulHash": "28957e91b922f269e26e2319899a202f8c75e47922674a598d522abcc1cc3e21"
     },
     {
       "id": "bankkart-bf7da79a37f1beca",
@@ -7010,14 +7010,14 @@
       "kosulHash": "6bc19b0ffb82956a88f14ecb17b94a4020f991cdcb30dfbca40cd8cab33bd808"
     },
     {
-      "id": "bankkart-2f615e75020cb422",
+      "id": "bankkart-9409adb2b2d3f53c",
       "program": "bankkart",
-      "baslik": "Dyson'da 9 Taksit",
+      "baslik": "Dyson'da 6 Taksit",
       "kategori": [],
       "marka": null,
       "baslangic": null,
       "bitis": "2027-01-31",
-      "url": "https://www.bankkart.com.tr/kampanyalar/beyaz-esya-ve-ev-aletleri/dysonda-9-taksit",
+      "url": "https://www.bankkart.com.tr/kampanyalar/beyaz-esya-ve-ev-aletleri/dysonda-6-taksit",
       "oran": null,
       "sabitKazanc": null,
       "taksitAy": 0,
@@ -7029,9 +7029,9 @@
       "minHarcama": null,
       "ustLimit": null,
       "oranIpucu": null,
-      "taksitIpucu": 9,
-      "metinOzeti": "Sektör: Diğer Kampanya Koşulları : Bireysel Bankkart kredi kartınız ile anlaşmalı Dyson Mağazalarında ve dyson.com.tr ' den yapacağınız alışverişlerinizde peşin fiyatına 9 taksit fırsatından yararlanabilirsiniz. İşlemlerin Bankkart anlaşmalı üye işyerlerinde ve Bankkart POS' undan yapılması gerekmektedir. Kampanyaya Bankkart Jest, Bankkart Prestij ve Bankkart Genç kredi kartları ile yapılacak işlemler dahildir. Bankkart Başak, Bankkart Ticari, Bankkart Business kartları ile yapılacak işlemlerde 6'ya varan taksit fırsatından yararlanabilirsiniz. Bankkart Jest Ücretsiz kartlar ile yapılacak işlemler kampanyaya dahil değildir. Bireysel ve ticari kartlar için uygulanan azami taksit sayısı yasal düzenlemelere göre farklılık gösterebilmektedir. T.C. Ziraat Bankası A.Ş. koşulları değiştirme ve kampanyayı durdurma hakkına sahiptir.",
-      "kosulHash": "fbc726bc830583fb69fceb1c230973d72de2c90de2e67468ae0b76be69d241b0"
+      "taksitIpucu": 6,
+      "metinOzeti": "Sektör: Diğer Kampanya Koşulları : Bankkart kredi kartınız ile anlaşmalı Dyson Mağazalarında ve dyson.com.tr ' den yapacağınız alışverişlerinizde peşin fiyatına 6 taksit fırsatından yararlanabilirsiniz. İşlemlerin Bankkart anlaşmalı üye işyerlerinde ve Bankkart POS' undan yapılması gerekmektedir. Kampanyaya Bankkart Jest, Bankkart Prestij ve Bankkart Genç, Bankkart Başak, Bankkart Ticari, Bankkart Business kartları kredi kartları ile yapılacak işlemler dahildir. Bankkart Jest Ücretsiz kartlar ile yapılacak işlemler kampanyaya dahil değildir. Bireysel ve ticari kartlar için uygulanan azami taksit sayısı yasal düzenlemelere göre farklılık gösterebilmektedir. T.C. Ziraat Bankası A.Ş. koşulları değiştirme ve kampanyayı durdurma hakkına sahiptir.",
+      "kosulHash": "5f4ce972480eaa6b7e8b89aa4381c2814e4d2de67dd7be7024475c90f687ea6a"
     },
     {
       "id": "bankkart-c6080d1ea9e0dbab",
@@ -7152,6 +7152,54 @@
       "taksitIpucu": 3,
       "metinOzeti": "Sektör: Eğitim Kampanya Koşulları: Bireysel Bankkart kredi kartınız ile Eğitim sektöründe 25.000-1.000.000 TL yurt içi peşin harcamalarınızı faizsiz olarak 3 aya kadar sonradan taksitlendirebilirsiniz. POS/ÖKC üzerinden gerçekleşen harcamalar (e-ticaret işlemleri dahil) sonradan taksitlendirilebilmektedir. Bankamız şubeleri ve dijital kanallarından kredi kartı ile yapılan ödemeler sonradan taksitlendirme kapsamına dahil değildir. Eğitim, Vergi (Kamu Ödemeleri), Sağlık ve Sigorta sektörlerinde bir müşterimiz bir takvim ayında toplam 10 adet peşin harcamasını faizsiz olarak taksitlendirebilecektir. Sonradan taksitlendirme ürün özelliğine ilişkin detaylı bilgiye buradan ulaşabilirsiniz. T.C. Ziraat Bankası A.Ş. kampanya koşullarını değiştirme veya durdurma hakkına sahiptir.",
       "kosulHash": "9d1bd0cb267206ded6bd30cfde9141db763c6b5cd434eafc638f48cc00c0167f"
+    },
+    {
+      "id": "bankkart-2410d519d93e44df",
+      "program": "bankkart",
+      "baslik": "EBSCOhost'ta Ücretsiz Dijital Kütüphane",
+      "kategori": [],
+      "marka": "ETS",
+      "baslangic": null,
+      "bitis": "2027-12-31",
+      "url": "https://www.bankkart.com.tr/kampanyalar/egitim-kitap-ve-kirtasiye/ebscohostta-ucretsiz-dijital-kutuphane",
+      "oran": null,
+      "sabitKazanc": null,
+      "taksitAy": 0,
+      "puanTipi": "serbest",
+      "katilimGerekli": true,
+      "tahmini": true,
+      "hesaplanabilir": false,
+      "kosul": "Koşullar, uygun kartlar ve ödeme yöntemi bankanın sayfasından kontrol edilmeli.",
+      "minHarcama": null,
+      "ustLimit": null,
+      "oranIpucu": null,
+      "taksitIpucu": null,
+      "metinOzeti": "Sektör: Eğitim Bankkart'tan, Bankkart Genç'lilere; uluslararası akademik makalelere ücretsiz ulaşım olanağı! Bankkart Genç'lilere özel; Bankkart Genç Akademi adresinden müşteri numaranız ve cep telefonu bilgileriniz ile giriş yaparak 600.000'den fazla e-kitaba ve 10.000'in üzerinde tam metin dergi koleksiyonuna erişim olanağı sağlayan EBSCOhost Dijital Kütüphane uygulamasından ücretsiz yararlanabilirsiniz. EBSCOhost; farklı disiplinleri kapsayan 10,000'in üzerinde tam metin (akademik ve popüler) dergi koleksiyonu ve binlerce farklı yayıncıdan, farklı disiplinlerde 600.000'den fazla e-kitap erişim olanağı sağlayan uygulamadır. Dijital Kütüphanemizden yararlanabilmek amacıyla Bankkart Genç Akademi menüsüne erişim için tıklayınız. T.C. Ziraat Bankası A.Ş. kampanya koşullarının tamamında değişiklik yapma ve kampanyayı durdurma hakkına sahiptir.",
+      "kosulHash": "7fbe0c8fec77656049e5c82cd8bfa95c6cd60ba82f4da00d971f211f8ef5d8a8"
+    },
+    {
+      "id": "bankkart-973d379f4d74a873",
+      "program": "bankkart",
+      "baslik": "Rosetta Stone'da Ücretsiz Dil Eğitimi",
+      "kategori": [],
+      "marka": "ETS",
+      "baslangic": null,
+      "bitis": "2027-12-31",
+      "url": "https://www.bankkart.com.tr/kampanyalar/egitim-kitap-ve-kirtasiye/rosetta-stoneda-ucretsiz-dil-egitimi",
+      "oran": null,
+      "sabitKazanc": null,
+      "taksitAy": 0,
+      "puanTipi": "serbest",
+      "katilimGerekli": true,
+      "tahmini": true,
+      "hesaplanabilir": false,
+      "kosul": "Koşullar, uygun kartlar ve ödeme yöntemi bankanın sayfasından kontrol edilmeli.",
+      "minHarcama": null,
+      "ustLimit": null,
+      "oranIpucu": null,
+      "taksitIpucu": null,
+      "metinOzeti": "Sektör: Eğitim Bankkart'tan, Bankkart Genç 'lilere; yabancı dil eğitimlerine ücretsiz ulaşım olanağı! Bankkart Genç'lilere özel; Bankkart Genç Akademi adresinden müşteri numaranız ve cep telefonu bilgileriniz ile giriş yaparak 30 farklı dilde konuşma, dinleme, okuma ve yazma yeteneklerini geliştirerek kullanıcılara esnek ve mobil bir öğrenme deneyimi sunan Rosetta Stone uygulamasından ücretsiz yararlanabilirsiniz. Dil öğrenme sürecini eğlenceli ve etkileşimli bir deneyime dönüştüren Rosetta Stone, dünya çapında milyonlarca kişiye dil becerilerini geliştirme olanağı sunan lider dil öğrenme aracıdır. Rosetta Stone bir dili tam anlamıyla öğretmeyi hedefler. Konuşma, dinleme, okuma ve yazma yetilerinin tamamını kapsar. İçerisinde telaffuz alıştırmalarına ek olarak kelime, dil bilgisi, karşılıklı diyalog, okuma, günlük kalıplar gibi farklı alıştırma türleri vardır. Tamamen sistematiktir ve European Framework of Reference for Languages skalasına göre B1 düzeyinde dil öğretir. Şimdi Bankkart Genç kart sahibi müşterilerimiz, Rosetta Stone'a ücretsiz olarak erişim sağlayabilirler ve 30 dil içerisinden istediklerini öğrenebilirler. Rosetta Stone'un mobil cihazlardan kullanılabilmesi için kullanım öncesi Rosetta Stone uygulamasının mobil cihaza indirilmesi gerekmektedir. Rosetta Stone mobil uygulamasının yüklü olduğu mobil cihazlarda Bankkart Genç Akademi menüsüne giriş yapılarak Rosetta ",
+      "kosulHash": "0341888047514b8c35ff09750e1e5ca80e2bd71628aee28e1626bd74b0c562d1"
     },
     {
       "id": "bankkart-28b6621b577283c7",
@@ -7399,7 +7447,7 @@
       "baslik": "Klima ve Kombi Alışverişinize 1.000 TL Jest Lira",
       "kategori": [],
       "marka": null,
-      "baslangic": "2027-01-01",
+      "baslangic": null,
       "bitis": "2027-01-31",
       "url": "https://www.bankkart.com.tr/kampanyalar/yapi-sektoru-ve-iklimlendirme/klima-ve-kombi-alisverisinize-1000-tl-jest-lira",
       "oran": null,
@@ -7413,9 +7461,7 @@
       "minHarcama": null,
       "ustLimit": null,
       "oranIpucu": null,
-      "taksitIpucu": null,
-      "metinOzeti": "Kart Numarası ile Katıl TCKN ile Katıl CEP TELEFONU NUMARANIZ 501 504 505 506 507 530 531 532 533 534 535 536 537 538 539 541 542 543 544 545 546 548 549 550 551 552 553 554 555 556 561 501 KARTINIZIN SON 6 HANESİ GÜVENLİK KODU GÖNDER CEP TELEFONU NUMARANIZ 501 504 505 506 507 530 531 532 533 534 535 536 537 538 539 541 542 543 544 545 546 548 549 550 551 552 553 554 555 556 561 501 TCKN GÜVENLİK KODU GÖNDER Size gelen kodu hatalı girdiniz. Lütfen bilgileri kontrol ederek tekrar deneyiniz. Size gelen kodu hatalı girdiniz. Lütfen bilgileri kontrol ederek tekrar deneyiniz. Sektör: Diğer Kampanya Koşulları: 1-31 Ocak 2027 tarihleri arasında bireysel Bankkart kredi kartınız ile seçili ısıtma & soğutma sektörlerindeki üye işyerlerimizde Bankkart POS 'undan tek seferde yapacağınız 50.000 TL ve üzeri alışverişiniz ile 1.000 TL Jest Lira kazanabilirsiniz. Kampanyaya Bankkart Mobil 'den veya bankkart.com.tr 'den katılabilirsiniz. Kampanyaya dahil üye iş yerlerimiz: Alarko, Baymak, Bosch, E.C.A, Mitsubishi, İklimsa Viessmann Kampanya müşteri bazındadır ve bir müşteri kampanyadan en fazla 1.000 TL Jest Lira kazanabilecektir. Seçili üye iş yerlerimizden yapacağınız fiziki ve e-ticaret işlemi kampanyaya dahildir. Ana faaliyeti ısıtma ve soğutma sektörü olmayan e-ticaret ve fiziki üye işyerlerinden yapılacak klima ve kombi alışverişi kampanyaya dahil değildir Bankkart'ınız ile yaptığınız alı",
-      "kosulHash": "964f760733dfc25e5466292e5ed815a11760b7c133fa031319570def98b3e324"
+      "taksitIpucu": null
     },
     {
       "id": "bankkart-3211e0e47aa92bbc",
@@ -7437,9 +7483,7 @@
       "minHarcama": null,
       "ustLimit": null,
       "oranIpucu": null,
-      "taksitIpucu": 5,
-      "metinOzeti": "Sektör: Araç Satış / Servis ve Yedek Parça Kampanya Koşulları : Bankkart kredi kartınız ile Bridgestone'da yapacağınız alışverişlerinizde peşin fiyatına 5 taksit fırsatından yararlanabilirsiniz. İşlemlerin Bankkart anlaşmalı üye işyerlerinde ve Bankkart POS' undan yapılması gerekmektedir. Kampanyaya Bankkart Jest, Bankkart Prestij, Bankkart Genç, Bankkart Başak, Bankkart Ticari ve Bankkart Business kredi kartları ile yapılacak işlemler dahildir. Bankkart Jest Ücretsiz kartlar ile yapılacak işlemler kampanyaya dahil değildir. Bireysel ve ticari kartlar için uygulanan azami taksit sayısı yasal düzenlemelere göre farklılık gösterebilmektedir. T.C. Ziraat Bankası A.Ş. koşulları değiştirme ve kampanyayı durdurma hakkına sahiptir.",
-      "kosulHash": "1f078362f8cfc7b25b087eda99e5d3e099fdfcabd705971cfd990cc1c57a1432"
+      "taksitIpucu": 5
     },
     {
       "id": "bankkart-14c437878e81c719",
@@ -11826,21 +11870,22 @@
   ],
   "kaynaklar": {
     "maximum": {
-      "durum": "ok",
-      "sonDeneme": "2027-01-01T08:59:50+00:00",
+      "durum": "hata",
+      "sonDeneme": "2027-01-02T06:48:29+00:00",
       "sonBasari": "2027-01-01T08:59:50+00:00",
-      "adet": 231
+      "adet": 231,
+      "mesaj": "Sayı kontrolü: 69 kayıt (önceki 231). Eski veri korundu."
     },
     "bankkart": {
       "durum": "ok",
-      "sonDeneme": "2027-01-01T08:59:50+00:00",
-      "sonBasari": "2027-01-01T08:59:50+00:00",
-      "adet": 87
+      "sonDeneme": "2027-01-02T06:48:29+00:00",
+      "sonBasari": "2027-01-02T06:48:29+00:00",
+      "adet": 89
     },
     "bonus": {
       "durum": "ok",
-      "sonDeneme": "2027-01-01T08:59:50+00:00",
-      "sonBasari": "2027-01-01T08:59:50+00:00",
+      "sonDeneme": "2027-01-02T06:48:29+00:00",
+      "sonBasari": "2027-01-02T06:48:29+00:00",
       "adet": 173
     }
   }
